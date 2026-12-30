@@ -1,0 +1,76 @@
+{
+  "sites": [
+    {
+      "key": "og",
+      "name": "欧歌",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/dongxipaopao/tvbox@main/py/og.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "dd",
+      "name": "多多",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/dongxipaopao/tvbox@main/py/dd.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "hb",
+      "name": "虎斑",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/dongxipaopao/tvbox@main/py/hb.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "wo",
+      "name": "玩偶",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/dongxipaopao/tvbox@main/py/wo.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "mo",
+      "name": "木偶",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/dongxipaopao/tvbox@main/py/mo.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "hj",
+      "name": "花卷",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/dongxipaopao/tvbox@main/py/hj.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "ex",
+      "name": "二小",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/dongxipaopao/tvbox@main/py/ex.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "ky",
+      "name": "快映",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/dongxipaopao/tvbox@main/py/ky.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ]
+}
