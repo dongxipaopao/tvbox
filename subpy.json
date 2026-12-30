@@ -4,7 +4,7 @@
       "key": "og",
       "name": "欧歌",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/dongxipaopao/tvbox@main/py/og.py",
+      "api": "https://dongxipaopao.github.io/tvbox/py/og.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -13,7 +13,7 @@
       "key": "dd",
       "name": "多多",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/dongxipaopao/tvbox@main/py/dd.py",
+      "api": "https://dongxipaopao.github.io/tvbox/py/dd.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -22,7 +22,7 @@
       "key": "hb",
       "name": "虎斑",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/dongxipaopao/tvbox@main/py/hb.py",
+      "api": "https://dongxipaopao.github.io/tvbox/py/hb.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -31,7 +31,7 @@
       "key": "wo",
       "name": "玩偶",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/dongxipaopao/tvbox@main/py/wo.py",
+      "api": "https://dongxipaopao.github.io/tvbox/py/wo.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -40,7 +40,7 @@
       "key": "mo",
       "name": "木偶",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/dongxipaopao/tvbox@main/py/mo.py",
+      "api": "https://dongxipaopao.github.io/tvbox/py/mo.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -49,7 +49,7 @@
       "key": "hj",
       "name": "花卷",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/dongxipaopao/tvbox@main/py/hj.py",
+      "api": "https://dongxipaopao.github.io/tvbox/py/hj.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -58,7 +58,7 @@
       "key": "ex",
       "name": "二小",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/dongxipaopao/tvbox@main/py/ex.py",
+      "api": "https://dongxipaopao.github.io/tvbox/py/ex.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -67,7 +67,7 @@
       "key": "ky",
       "name": "快映",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/dongxipaopao/tvbox@main/py/ky.py",
+      "api": "https://dongxipaopao.github.io/tvbox/py/ky.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -76,7 +76,7 @@
       "key": "mv",
       "name": "音乐MV",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/dongxipaopao/tvbox@main/py/mv.py",
+      "api": "https://dongxipaopao.github.io/tvbox/py/mv.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -85,7 +85,7 @@
       "key": "555",
       "name": "555电影",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/dongxipaopao/tvbox@main/py/555.py",
+      "api": "https://dongxipaopao.github.io/tvbox/py/555.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -94,7 +94,7 @@
       "key": "jh",
       "name": "聚合音乐",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/dongxipaopao/tvbox@main/py/jh.py",
+      "api": "https://dongxipaopao.github.io/tvbox/py/jh.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -103,7 +103,7 @@
       "key": "ys",
       "name": "央视频",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/dongxipaopao/tvbox@main/py/ys.js",
+      "api": "https://dongxipaopao.github.io/tvbox/py/ys.js",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
