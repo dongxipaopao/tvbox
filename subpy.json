@@ -71,6 +71,42 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "mv",
+      "name": "音乐MV",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/dongxipaopao/tvbox@main/py/mv.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "555",
+      "name": "555电影",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/dongxipaopao/tvbox@main/py/555.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "jh",
+      "name": "聚合音乐",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/dongxipaopao/tvbox@main/py/jh.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "ys",
+      "name": "央视频",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/dongxipaopao/tvbox@main/py/ys.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     }
   ]
 }
