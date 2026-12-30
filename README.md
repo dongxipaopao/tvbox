@@ -26,6 +26,10 @@ https://raw.githubusercontent.com/dongxipaopao/tvbox/main/subpy.json
 | 花卷 | `py/hj.py` | `hj` |
 | 二小 | `py/ex.py` | `ex` |
 | 快映 | `py/ky.py` | `ky` |
+| 音乐MV | `py/mv.py` | `mv` |
+| 555电影 | `py/555.py` | `555` |
+| 聚合音乐 | `py/jh.py` | `jh` |
+| 央视频 | `py/ys.js` | `ys` |
 
 文件名规则：源名前两个字的拼音首字母（如欧歌 → `og.py`）。
 
